@@ -1136,12 +1136,12 @@ footer a:hover {
     }
 
     .price-description {
-        max-width: 320px;
-        margin: 0 auto;
+        max-width: 340px;
+        margin: 40px auto 0;
         padding: 0;
 
-        font-size: 13px;
-        line-height: 2.1;
+        font-size: 12px;
+        line-height: 2;
         text-align: center;
     }
 
@@ -1154,12 +1154,12 @@ footer a:hover {
     }
 
     .campaign-note {
-        max-width: 320px;
+        max-width: 340px;
         margin: 0 auto;
         padding: 0;
-
-        font-size: 12px;
-        line-height: 2;
+    
+        font-size: 11px;
+        line-height: 1.9;
         text-align: center;
     }
 
